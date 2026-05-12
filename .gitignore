@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Benchmark output (keep the sample, ignore the rest)
+results/*.json
+results/*.csv
+!results/sample_bench.json

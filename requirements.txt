@@ -1,0 +1,5 @@
+requests>=2.31.0
+
+# Install vLLM with ROCm support separately on the GPU host, e.g.:
+#   pip install vllm  # on a ROCm 6.x box, picks the HIP build
+# See: https://docs.vllm.ai/en/latest/getting_started/amd-installation.html
