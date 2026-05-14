@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-05-14T09:22:11.482Z",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "concurrency": 16,
+  "requests": 200,
+  "failed": 0,
+  "wall_seconds": 41.27,
+  "throughput_tok_s": 1182.4,
+  "ttft_p50": 0.0841,
+  "ttft_p99": 0.2913,
+  "latency_p50": 3.114,
+  "latency_p90": 4.027,
+  "latency_p99": 5.882,
+  "latency_mean": 3.298
+}
